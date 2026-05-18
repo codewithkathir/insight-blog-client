@@ -1,0 +1,117 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --background-muted: #f8fafc;
+  --foreground: #0f172a;
+  --foreground-muted: #64748b;
+  --border: #e2e8f0;
+  --card: #ffffff;
+  --primary: #2563eb;
+  --primary-hover: #1d4ed8;
+  --primary-active: #1e40af;
+  --primary-foreground: #ffffff;
+  --primary-light: #eff6ff;
+  --primary-light-hover: #dbeafe;
+  --ring: #3b82f6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-background-muted: var(--background-muted);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  background: var(--background-muted);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--foreground);
+  font-weight: 600;
+}
+
+.prose h1, .prose h2, .prose h3 { font-weight: 600; margin-top: 1em; color: var(--foreground); }
+.prose p { margin: 0.5em 0; color: #334155; }
+.prose ul { list-style: disc; padding-left: 1.5em; }
+.prose blockquote {
+  border-left: 3px solid #93c5fd;
+  padding-left: 1em;
+  color: var(--foreground-muted);
+}
+.prose pre {
+  background: var(--primary-light);
+  padding: 1em;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  border: 1px solid #bfdbfe;
+}
+
+.blog-preview-content table,
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+.blog-preview-content th,
+.blog-preview-content td,
+.prose table th,
+.prose table td {
+  border: 1px solid var(--border);
+  padding: 0.5rem 0.75rem;
+}
+.blog-preview-content th,
+.prose table th {
+  background: var(--primary-light);
+  font-weight: 600;
+}
+.blog-preview-content img {
+  border-radius: 0.75rem;
+  max-width: 100%;
+}
+.ProseMirror:focus {
+  outline: none;
+}
+
+.prose mark,
+.blog-preview-content mark,
+.ProseMirror mark {
+  border-radius: 0.2em;
+  padding: 0.1em 0.15em;
+  color: inherit;
+  box-decoration-break: clone;
+}
+
+/* Blog template polish */
+.blog-preview-content {
+  line-height: 1.75;
+}
+.blog-preview-content h2 {
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+}
+.blog-preview-content h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 1.25rem;
+}
+.blog-preview-content a {
+  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.blog-preview-content a:hover {
+  color: var(--primary-hover);
+}
